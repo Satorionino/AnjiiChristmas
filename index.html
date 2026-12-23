@@ -66,7 +66,7 @@ function setup() {
   cv.width = W * d; cv.height = H * d; x.setTransform(d, 0, 0, d, 0, 0);
   seed = 2512;
   S = Math.min(W * .98, H * .76, 820);
-  const top = Math.min(H - S * .98, H * .64 - S * .45) + H * .05;;
+  const top = Math.min(H - S * .98, H * .64 - S * .45) + H * .09;;
 
   heads = PLAN.map(([type, px, py, size, delay, extra]) => {
     const h = { bloomAt: delay, tapped: -9, lean: 0, type, x: W / 2 + px * S, y: top + py * S, r: size * S, delay, extra, phase: rnd(0, TAU) };
